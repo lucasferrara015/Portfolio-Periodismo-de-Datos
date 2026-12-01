@@ -73,6 +73,10 @@ ORDER BY Variacion_Pobreza_PP ASC;
   * El corte de variación 2025 incluye los 8 países con dato de pobreza nacional en 2025 y registro previo comparable (`Argentina`, `Ecuador`, `Paraguay`, `Costa Rica`, `Honduras`, `Perú`, `República Dominicana` y `Bolivia`).
 
 ---
+## Gráfico principal
 
+Gráfico de barras horizontales divergentes generado con `matplotlib` que ordena los países según la variación interanual en puntos porcentuales (`pp`) respecto a 2024, mostrando además el nivel porcentual alcanzado en 2025.
+
+![Pobreza en América Latina 2025](pobreza_2025_con_argentina.png)
 
 
