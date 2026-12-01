@@ -74,12 +74,5 @@ ORDER BY Variacion_Pobreza_PP ASC;
 
 ---
 
-## Estructura sugerida del repositorio
 
-```text
-├── BANCO_MUNDIAL_informe_LATAM_2.ipynb
-├── base_maestra_latam_2020_2025.csv
-├── pobreza_variacion_2024_2025_limpio.csv
-├── pobreza_2025_con_argentina.png
-└── README.md
-```
+
