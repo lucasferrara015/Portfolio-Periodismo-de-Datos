@@ -8,14 +8,14 @@ Análisis periodístico y visualización de datos sobre las asimetrías económi
 
 1. **Comparativa territorial / provincial (2023) — Datawrapper**  
    * **Enlace:** [Ver gráfico interactivo en Datawrapper](https://datawrapper.dwcdn.net/JnLPA/1/)
-   * **Enfoque:** Fotografía de la brecha estructural actual entre jurisdicciones, mostrando la distancia entre distritos de altos ingresos por habitante (CABA, Neuquén, Tierra del Fuego) y las provincias del norte argentino (NEA y NOA).
+   * **Enfoque:** Fotografía de la brecha estructural actual entre regiones, mostrando la distancia entre distritos de altos ingresos por habitante (CABA, Neuquén, Tierra del Fuego) y las provincias del norte argentino (NEA y NOA).
 
 2. **Evolución histórica de provincias seleccionadas (1895–2023) — Flourish (*Line Chart*)**  
    * **Enlace:** [Ver gráfico interactivo en Flourish](https://public.flourish.studio/visualisation/31149784/)
    * **Enfoque:** Seguimiento de largo plazo para **Neuquén, CABA, Santa Fe, Córdoba, Buenos Aires y Mendoza**. Destaca el salto histórico de Neuquén, que pasó de ocupar el último puesto en 1895 (\$1.710,29) a ubicarse en el segundo lugar nacional en 2023 (\$33.454,53), multiplicando por 19,6 su nivel inicial.
 
 3. **Carrera histórica de trayectorias (1895–2023) — Flourish (*Line Chart Race*)**  
-   * **Enlace:** [Ver animación en Flourish](https://flourish-user-preview.com/31149899/eiLZlJ2ISr9CiIHNjbMylVEZG-8VBkwfB73a6fy7AyTNNItWxywwx8f5SlpBphC-/) *(Nota: enlace de vista previa; reemplazar por el enlace público definitivo al publicar desde Flourish).*
+   * **Enlace:** [Ver animación en Flourish](https://flourish-user-preview.com/31149899/eiLZlJ2ISr9CiIHNjbMylVEZG-8VBkwfB73a6fy7AyTNNItWxywwx8f5SlpBphC-/) 
    * **Enfoque:** Visualización animada que permite reproducir cronológicamente los cambios de liderazgo y la convergencia o divergencia entre las jurisdicciones seleccionadas a lo largo de 128 años.
 
 ---
@@ -45,11 +45,12 @@ El procesamiento, limpieza y remodelación de datos se realizó en **Google Cola
 ## 📁 Estructura del repositorio
 
 ```text
+data
 ├── provincia_pib_pc.csv                         # Dataset original (696 filas, 1895–2023)
 ├── flourish_evolucion_pib_pc_provincias.csv     # Tabla wide (años en filas) para Line Chart
 ├── flourish_line_chart_race_provincias.csv      # Tabla transpuesta (provincias en filas) para Line Chart Race
-├── analisis_pib_provincial.ipynb                # Cuaderno de Python con limpieza y exportación
-└── README.md                                    # Documentación metodológica del proyecto
+
+analisis_pib_provincial.ipynb                # Cuaderno de Python con limpieza y exportación
 ```
 
 ---
